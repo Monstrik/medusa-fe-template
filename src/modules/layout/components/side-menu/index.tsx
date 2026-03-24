@@ -8,6 +8,7 @@ import { Fragment } from "react"
 import LocalizedClientLink from "@modules/common/components/localized-client-link"
 import CountrySelect from "../country-select"
 import LanguageSelect from "../language-select"
+import ThemeToggle from "../theme-toggle"
 import { HttpTypes } from "@medusajs/types"
 import { Locale } from "@lib/data/locales"
 
@@ -124,6 +125,9 @@ const SideMenu = ({ regions, locales, currentLocale }: SideMenuProps) => {
                             countryToggleState.state ? "-rotate-90" : ""
                           )}
                         />
+                      </div>
+                      <div className="flex justify-between">
+                        <ThemeToggle />
                       </div>
                       <Text className="flex justify-between txt-compact-small">
                         © {new Date().getFullYear()} Medusa Store. All rights
